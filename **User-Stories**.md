@@ -6,3 +6,4 @@
 #  As a Logged In User I want to be able to log out so No Other Person can use my fuctionality. 
 #  As a Logged In User I want to be able to add events to my personal WatchList.
 #  As a Logged In User I want to be able to Follow any Individual Artist.
+#  As a Logged In User I want to be able to Comment on an Individual Venue's page.
